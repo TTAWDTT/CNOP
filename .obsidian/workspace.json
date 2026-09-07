@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/Manifold-CNOP/Adam的失效.md",
+                "file": "content/Manifold-CNOP/不同优化器用于求 ENSO 事件的 CNOP 的表现.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Adam的失效"
+              "title": "不同优化器用于求 ENSO 事件的 CNOP 的表现"
             }
           }
         ]
@@ -191,32 +191,34 @@
   },
   "active": "9ab760dafdfb3954",
   "lastOpenFiles": [
-    "content/Manifold-CNOP/Manifold-CNOP.md",
+    "public/Pasted image 20260907091907.png",
     "content/Manifold-CNOP/Adam的失效.md",
-    "content/Manifold-CNOP/未命名.md",
+    "content/Manifold-CNOP/Manifold-CNOP.md",
+    "content/Manifold-CNOP/不同优化器用于求 ENSO 事件的 CNOP 的表现.md",
+    "public/g365d_work_summary_zh.md",
+    "out/_next/data/fttp6irMRWeaF1pBl973t/doc/Manifold-CNOP/Manifold-CNOP.json",
+    "out/_next/data/fttp6irMRWeaF1pBl973t/doc/Manifold-CNOP/Adam的失效.json",
+    "out/_next/data/fttp6irMRWeaF1pBl973t/doc/README.json",
+    "out/_next/data/fttp6irMRWeaF1pBl973t/doc/Manifold-CNOP",
+    "out/_next/data/fttp6irMRWeaF1pBl973t/index.json",
+    "out/_next/data/fttp6irMRWeaF1pBl973t/doc",
+    "out/_next/data/fttp6irMRWeaF1pBl973t",
+    "out/_next/static/media/KaTeX_Math-Italic.0x23a-bmp-5tg.ttf",
+    "out/_next/static/media/KaTeX_Math-BoldItalic.0ja97dn.cpc87.woff2",
+    "out/_next/static/media/KaTeX_Math-Italic.09xkhecjcn5r9.woff",
+    "out/Pasted image 20260902162849.png",
+    "out/Pasted image 20260902144813.png",
+    "out/Pasted image 20260902153619.png",
+    "out/Pasted image 20260902144132.png",
+    "out/d4_stacked.png",
+    "out/eof_atlas_decompose.png",
+    "out/062f271da85f3a82eb982cb221a0c93b.png",
     "README.md",
     "public/d4_stacked.png",
     "public/eof_atlas_decompose.png",
     "public/062f271da85f3a82eb982cb221a0c93b.png",
-    "public/Pasted image 20260902162849.png",
-    "public/Pasted image 20260902153619.png",
-    "public/Pasted image 20260902144813.png",
-    "public/Pasted image 20260902144132.png",
-    "out/index.html",
-    "out/_next/data/zt7tfH1V5itl6yKhV8_Hk/doc/Manifold-CNOP/Manifold-CNOP.json",
-    "out/_next/data/zt7tfH1V5itl6yKhV8_Hk/doc/README.json",
-    "out/_next/data/zt7tfH1V5itl6yKhV8_Hk/doc/Manifold-CNOP",
-    "out/_next/data/zt7tfH1V5itl6yKhV8_Hk/index.json",
-    "out/_next/data/zt7tfH1V5itl6yKhV8_Hk/doc",
-    "out/_next/data/zt7tfH1V5itl6yKhV8_Hk",
-    "out/_next/static/zt7tfH1V5itl6yKhV8_Hk/_ssgManifest.js",
-    "out/_next/static/zt7tfH1V5itl6yKhV8_Hk/_clientMiddlewareManifest.js",
-    "out/_next/static/zt7tfH1V5itl6yKhV8_Hk/_buildManifest.js",
-    "out/Pasted image 20260902103958.png",
     "content/README.md",
-    "public/avatar.png",
     "content/research/cnop.md",
-    "public/Pasted image 20260902103958.png",
     "content/guides/writing.md"
   ]
 }
