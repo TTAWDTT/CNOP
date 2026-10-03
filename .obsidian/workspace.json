@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/Manifold-CNOP/不同优化器用于求 ENSO 事件的 CNOP 的表现.md",
+                "file": "content/Articles/GenFocal.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "不同优化器用于求 ENSO 事件的 CNOP 的表现"
+              "title": "GenFocal"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "e2bf0ac11f72af07",
@@ -191,10 +190,14 @@
   },
   "active": "9ab760dafdfb3954",
   "lastOpenFiles": [
+    "public/Pasted image 20261003172912.png",
+    "content/Manifold-CNOP/不同优化器用于求 ENSO 事件的 CNOP 的表现.md",
+    "content/Articles/README.md",
+    "content/Articles/GenFocal.md",
+    "content/Manifold-CNOP/Manifold-CNOP.md",
+    "content/Articles",
     "public/Pasted image 20260907091907.png",
     "content/Manifold-CNOP/Adam的失效.md",
-    "content/Manifold-CNOP/Manifold-CNOP.md",
-    "content/Manifold-CNOP/不同优化器用于求 ENSO 事件的 CNOP 的表现.md",
     "public/g365d_work_summary_zh.md",
     "out/_next/data/fttp6irMRWeaF1pBl973t/doc/Manifold-CNOP/Manifold-CNOP.json",
     "out/_next/data/fttp6irMRWeaF1pBl973t/doc/Manifold-CNOP/Adam的失效.json",
@@ -205,7 +208,6 @@
     "out/_next/data/fttp6irMRWeaF1pBl973t",
     "out/_next/static/media/KaTeX_Math-Italic.0x23a-bmp-5tg.ttf",
     "out/_next/static/media/KaTeX_Math-BoldItalic.0ja97dn.cpc87.woff2",
-    "out/_next/static/media/KaTeX_Math-Italic.09xkhecjcn5r9.woff",
     "out/Pasted image 20260902162849.png",
     "out/Pasted image 20260902144813.png",
     "out/Pasted image 20260902153619.png",
@@ -216,7 +218,6 @@
     "README.md",
     "public/d4_stacked.png",
     "public/eof_atlas_decompose.png",
-    "public/062f271da85f3a82eb982cb221a0c93b.png",
     "content/README.md",
     "content/research/cnop.md",
     "content/guides/writing.md"
