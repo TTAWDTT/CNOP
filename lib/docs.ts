@@ -246,6 +246,7 @@ function stripTitle(markdown: string) {
   return markdown
     .replace(/^\uFEFF/, "")
     .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, "")
+    .trimStart()
     .replace(/^#\s+.+\r?\n?/, "")
     .trimStart();
 }
